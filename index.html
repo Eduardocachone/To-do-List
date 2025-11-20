@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>To-Do List</title>
+</head>
+<body>
+    <header class="header">
+        <span class="titel">📝 GERENCIADOR DE TAREFAS</span>
+        <span class="subTitle" >Organize suas tarefas de forma simples e eficiente</span>
+    </header>
+    
+
+    <div class="containerImput">
+        <span class="titleTaskCreate">CRIE SUA TAREFA</span>
+        <div class="containerInputCreate">
+            <input type="text" id="inputTask" placeholder="Digite uma nova tarefa...">
+            <button id="buttonSand" >+ ADICIONAR</button>
+        </div>
+    </div>
+
+    <div class="menuTasks">
+        <div class="divSpans">
+            <div class="divSpans2">
+                <div id="divSpanPeding">
+                    <span id="spanPending">Pendentes</span>    
+                    <div id="lineBottonPending"></div>            
+                </div>
+                <div id="divSpanCompleted">
+                    <span id="spanCompleted">Concluidas</span>    
+                    <div id="lineBottonCompleted"></div>          
+                </div>
+            </div>
+            <button id="deleteAll">Apagar tudo</button>
+        </div>
+        <div class="divBotton"></div>
+    </div>
+
+    <div class="containerTasks">
+        <div id="tabPending">
+            
+            <div id="taskPending"></div>
+        </div>
+         <div id="tabCompleted">
+            
+            <div id="taskcompleted"></div>
+        </div>  
+    </div>
+    <div id="bottonContainer">
+        
+    </div>
+    <div class="botton">
+        <div class="bottonCreditos">
+            <span class="spanBotton" >Um site simples onde você pode adicionar suas tarefas e se organizar de forma prática.</span>
+            <span class="creditos" >Copyright © Eduardo Cachone. 2025</span>
+        </div>
+    </div>
+    <script src="script.js" ></script>
+</body>
+</html>
